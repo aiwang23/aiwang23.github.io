@@ -6,7 +6,7 @@
 
 ## Linux
 
-- 在 Debian 上给 labwc 配一套轻量桌面
+- [在 Debian 上给 labwc 配一套轻量桌面](linux/labwc.html)
 
 ## 嵌入式开发
 
